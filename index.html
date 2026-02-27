@@ -11,7 +11,6 @@
 
 <body>
     <div class="game-container" id="gameContainer">
-        <!-- Top bar -->
         <div class="top-bar">
 
             <p class="instruction">Click on the game area and press ENTER to start</p>
@@ -20,36 +19,30 @@
             </button>
         </div>
 
-        <!-- Main content -->
         <div class="main-content">
-            <!-- Title -->
             <div class="title">
                 <h1 class="title-text">D<span class="o-letter">O</span>NKEY K<span class="o-letter">O</span>NG</h1>
             </div>
 
-            <!-- Game characters section -->
             <div class="characters-section">
-                <!-- Left oil barrel with fire -->
                 <div class="oil-barrel left">
-                    <img src="Screenshot_2026-02-17_at_11.45.37_AM-removebg-preview.png" alt="Oil Barrel"
+                    <img src="imgs/Screenshot_2026-02-17_at_11.45.37_AM-removebg-preview.png" alt="Oil Barrel"
                         style="width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated;">
                 </div>
 
-                <!-- Donkey Kong -->
                 <div class="donkey-kong" id="donkeyKong">
                     <img src="imgs/1.png" alt="DK Frame 1" class="dk-frame dk-frame-1">
                     <img src="imgs/2.png" alt="DK Frame 2" class="dk-frame dk-frame-2">
                     <img src="imgs/3.png" alt="DK Frame 3" class="dk-frame dk-frame-3">
                 </div>
+                <!---------------------kushals part  above-------------------------------------------->
 
-                <!-- Right oil barrel with fire -->
                 <div class="oil-barrel right">
-                    <img src="Screenshot_2026-02-17_at_11.45.37_AM-removebg-preview.png" alt="Oil Barrel"
+                    <img src="imgs/Screenshot_2026-02-17_at_11.45.37_AM-removebg-preview.png" alt="Oil Barrel"
                         style="width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated;">
                 </div>
             </div>
 
-            <!-- Menu -->
             <nav class="menu">
                 <div class="menu-item active" id="newGame">
                     <div class="mario-icon"></div>
@@ -67,9 +60,7 @@
             </nav>
         </div>
 
-        <!-- Game Screen (Hidden by default) -->
         <div id="gameScreen" class="game-screen" style="display: none;">
-            <!-- HUD -->
             <div class="hud">
                 <div class="score-container">
                     <div class="score-label">SCORE</div>
@@ -86,10 +77,9 @@
                     <div class="mario-life-icon"></div>
                 </div>
             </div>
+            <!-- ------------------------------anjalis part above--------------------- -->
 
-            <!-- Game Board -->
             <div class="game-board">
-                <!-- Platforms -->
                 <div class="platform platform-1"></div>
                 <div class="platform platform-2"></div>
                 <div class="platform platform-3"></div>
@@ -97,40 +87,30 @@
                 <div class="platform platform-5"></div>
                 <div class="platform platform-6"></div>
 
-                <!-- Ladders -->
-                <!-- L1 to L2 -->
                 <div class="ladder ladder-1-2"></div>
-                <!-- L2 to L3 -->
                 <div class="ladder ladder-2-3"></div>
-                <!-- L3 to L4 -->
                 <div class="ladder ladder-3-4"></div>
-                <!-- L4 to L5 -->
                 <div class="ladder ladder-4-5"></div>
-                <!-- L5 to L6 -->
                 <div class="ladder ladder-5-6"></div>
 
-                <!-- Donkey Kong Game Sprite -->
                 <div id="dkGameSprite" class="dk-game-sprite">
                     <img src="imgs/1.png" class="dk-game-frame" alt="DK">
                 </div>
 
-                <!-- Mario Game Sprite (Hidden initially) -->
                 <div id="marioGameSprite" class="mario-game-sprite" style="display: none;">
                     <div class="mario-game-icon"></div>
                 </div>
 
-                <!-- Oil Barrel (Game Screen) -->
                 <div class="oil-barrel game-barrel">
-                    <img src="Screenshot_2026-02-17_at_11.45.37_AM-removebg-preview.png" alt="Oil Barrel"
+                    <img src="imgs/Screenshot_2026-02-17_at_11.45.37_AM-removebg-preview.png" alt="Oil Barrel"
                         style="width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated;">
                 </div>
             </div>
         </div>
 
-        <!-- Flash Overlay (hidden by default) -->
         <div id="flashOverlay" class="overlay flash-overlay"></div>
+        <!-- part 3 above -->
 
-        <!-- Controls Overlay (hidden by default) -->
         <div id="controlsOverlay" class="overlay">
             <div class="overlay-content">
                 <h2>CONTROLS</h2>
@@ -142,7 +122,6 @@
             </div>
         </div>
 
-        <!-- About Overlay (hidden by default) -->
         <div id="aboutOverlay" class="overlay">
             <div class="overlay-content">
                 <h2>ABOUT</h2>
@@ -154,7 +133,6 @@
             </div>
         </div>
 
-        <!-- Win Overlay (hidden by default) -->
         <div id="winOverlay" class="overlay win-overlay">
             <div class="overlay-content">
                 <h2 class="win-title">🎉 YOU WON! 🎉</h2>
@@ -169,3 +147,4 @@
 </body>
 
 </html>
+<!-- ---------xsabove part 4---------- -->

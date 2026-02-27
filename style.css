@@ -1,4 +1,3 @@
-/* Reset and base styles */
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +11,6 @@ body {
     min-height: 100vh;
 }
 
-/* Game container */
 .game-container {
     width: 100%;
     min-height: 100vh;
@@ -22,7 +20,6 @@ body {
     position: relative;
 }
 
-/* Top bar */
 .top-bar {
     display: flex;
     justify-content: space-between;
@@ -91,7 +88,6 @@ body {
     border-top: none;
 }
 
-/* Main content */
 .main-content {
     flex: 1;
     display: flex;
@@ -101,7 +97,6 @@ body {
     gap: 20px;
 }
 
-/* Title */
 .title {
     margin-top: 20px;
 }
@@ -136,7 +131,6 @@ body {
     background-clip: text;
 }
 
-/* Characters section */
 .characters-section {
     display: flex;
     justify-content: center;
@@ -145,7 +139,6 @@ body {
     margin: 20px 0;
 }
 
-/* Oil Barrel */
 .oil-barrel {
     display: flex;
     flex-direction: column;
@@ -197,7 +190,7 @@ body {
 .barrel-body::after {
     bottom: 25px;
 }
-
+/* --------------------------------------------------------kushals above ---------------------------- ------------------*/
 .oil-label {
     background: #0066cc;
     color: #fff;
@@ -207,7 +200,6 @@ body {
     z-index: 1;
 }
 
-/* Fire animation */
 .fire {
     width: 50px;
     height: 40px;
@@ -264,7 +256,6 @@ body {
     }
 }
 
-/* Additional fire spark animation */
 .fire::before {
     content: '';
     position: absolute;
@@ -289,7 +280,6 @@ body {
     }
 }
 
-/* Donkey Kong */
 .donkey-kong {
     width: 220px;
     height: 220px;
@@ -299,7 +289,6 @@ body {
     position: relative;
 }
 
-/* DK frames - stacked on top of each other with consistent sizing */
 .dk-frame {
     position: absolute;
     width: 220px;
@@ -307,14 +296,11 @@ body {
     object-fit: contain;
     image-rendering: pixelated;
     opacity: 0;
-    /* Center the images */
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
 }
 
-/* Animation for 3-frame loop: 1 -> 2 -> 3 -> 1 -> 2 -> 3... */
-/* Total duration 2.25s = 0.75s per frame */
 .dk-frame-1 {
     animation: dkFrame1 2.25s steps(1) infinite;
 }
@@ -327,7 +313,6 @@ body {
     animation: dkFrame3 2.25s steps(1) infinite;
 }
 
-/* Frame 1 visible: 0% - 33.33% (1.5 seconds) */
 @keyframes dkFrame1 {
     0%, 33.32% {
         opacity: 1;
@@ -337,7 +322,6 @@ body {
     }
 }
 
-/* Frame 2 visible: 33.33% - 66.66% (1.5 seconds) */
 @keyframes dkFrame2 {
     0%, 33.32% {
         opacity: 0;
@@ -350,7 +334,6 @@ body {
     }
 }
 
-/* Frame 3 visible: 66.66% - 100% (1.5 seconds) */
 @keyframes dkFrame3 {
     0%, 66.65% {
         opacity: 0;
@@ -360,7 +343,6 @@ body {
     }
 }
 
-/* Menu */
 .menu {
     display: flex;
     flex-direction: column;
@@ -399,6 +381,8 @@ body {
     }
 }
 
+/*---------------------------------- -----above part 2---------------------------- */
+
 .mario-placeholder {
     width: 30px;
     height: 30px;
@@ -417,12 +401,10 @@ body {
     color: #fff;
 }
 
-/* Selection indicator */
 .menu-item.active .mario-icon {
     display: block;
 }
 
-/* Responsive adjustments */
 @media (max-width: 600px) {
     .title-text {
         font-size: 24px;
@@ -460,7 +442,6 @@ body {
     }
 }
 
-/* Game Screen Styles */
 .game-screen {
     width: 100%;
     height: 100vh;
@@ -473,7 +454,6 @@ body {
     flex-direction: column;
 }
 
-/* HUD */
 .hud {
     display: flex;
     justify-content: space-between;
@@ -512,12 +492,9 @@ body {
 .mario-life-icon {
     width: 20px;
     height: 20px;
-    background-color: #e52521; /* Mario red stub */
-    /* Simple placeholder for life icon using rough shape */
-    clip-path: polygon(20% 0, 80% 0, 100% 20%, 100% 100%, 0 100%, 0 20%);
+    background-color: #e52521;    clip-path: polygon(20% 0, 80% 0, 100% 20%, 100% 100%, 0 100%, 0 20%);
 }
 
-/* Game Board */
 .game-board {
     flex: 1;
     position: relative;
@@ -527,36 +504,24 @@ body {
     overflow: hidden;
 }
 
-/* Platforms / Girders */
 .platform {
     position: absolute;
     height: 25px;
-    background-color: #590000; /* Darker red base */
-    border-top: 2px solid #ff99cc; /* Pinkish highlight */
-    border-bottom: 2px solid #ff99cc;
+    background-color: #590000;    border-top: 2px solid #ff99cc;    border-bottom: 2px solid #ff99cc;
     width: 100%;
-    /* Create zigzag truss pattern */
     background-image: 
         linear-gradient(45deg, transparent 48%, #ff0000 48%, #ff0000 52%, transparent 52%),
         linear-gradient(-45deg, transparent 48%, #ff0000 48%, #ff0000 52%, transparent 52%);
     background-size: 20px 20px;
 }
 
-/* Platform Positions (based on screenshot roughly) */
-/* Bottom 1 */
 .platform-1 { bottom: 5%; width: 100%; left: 0; }
-/* 2 */
 .platform-2 { bottom: 22%; width: 85%; right: 0; }
-/* 3 */
 .platform-3 { bottom: 39%; width: 85%; left: 0; }
-/* 4 */
 .platform-4 { bottom: 56%; width: 85%; right: 0; }
-/* 5 */
 .platform-5 { bottom: 73%; width: 85%; left: 0; }
-/* Top 6 */
 .platform-6 { bottom: 90%; width: 60%; left: 20%; }
 
-/* Ladders */
 .ladder {
     position: absolute;
     width: 30px;
@@ -572,32 +537,26 @@ body {
     z-index: 1;
 }
 
-/* Ladder positions connecting platforms */
-/* L1->L2 */
 .ladder-1-2 { 
     height: 18%; 
     bottom: 5%; 
     right: 15%; 
 }
-/* L2->L3 */
 .ladder-2-3 { 
     height: 18%; 
     bottom: 22%; 
     left: 15%; 
 }
-/* L3->L4 */
 .ladder-3-4 { 
     height: 18%; 
     bottom: 39%; 
     right: 30%; 
 }
-/* L4->L5 */
 .ladder-4-5 { 
     height: 18%; 
     bottom: 56%; 
     left: 30%; 
 }
-/* L5->L6 (Climb to top) */
 .ladder-5-6 { 
     height: 18%; 
     bottom: 73%; 
@@ -605,7 +564,6 @@ body {
     transform: translateX(-50%);
 }
 
-/* DK Game Sprite */
 .dk-game-sprite {
     position: absolute;
     width: 80px;
@@ -624,8 +582,6 @@ body {
     image-rendering: pixelated;
 }
 
-/* Define climbing classes if needed, but we might control via JS for positions */
-/* Mario Game Sprite */
 .mario-game-sprite {
     position: absolute;
     width: 40px;
@@ -633,7 +589,7 @@ body {
     z-index: 10;
     transition: left 0.05s linear, bottom 0.05s linear;
 }
-
+/* -----------------------------------------------------------------------above part 3---------------------------------------------------------------------------------------------------------------------- */
 .mario-game-icon {
     width: 100%;
     height: 100%;
@@ -643,12 +599,10 @@ body {
     image-rendering: pixelated;
 }
 
-/* Flip Mario for direction */
 .mario-game-sprite.facing-left .mario-game-icon {
     transform: scaleX(-1);
 }
 
-/* Walking animation */
 .mario-game-sprite.walking .mario-game-icon {
     animation: marioWalk 0.2s steps(2) infinite;
 }
@@ -667,7 +621,6 @@ body {
     50% { transform: scaleX(-1) translateY(-2px); }
 }
 
-/* Jumping animation */
 .mario-game-sprite.jumping .mario-game-icon {
     animation: marioJump 0.4s ease-out infinite;
 }
@@ -686,7 +639,6 @@ body {
     50% { transform: scaleX(-0.9) scaleY(1.15); }
 }
 
-/* Climbing animation */
 .mario-game-sprite.climbing .mario-game-icon {
     background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><rect fill="%23e52521" x="3" y="0" width="10" height="6"/><rect fill="%230033cc" x="2" y="6" width="12" height="8"/><rect fill="%23ffa500" x="0" y="4" width="3" height="4"/><rect fill="%23ffa500" x="13" y="4" width="3" height="4"/></svg>');
     animation: marioClimb 0.3s steps(2) infinite;
@@ -697,7 +649,6 @@ body {
     50% { transform: scaleX(-1); }
 }
 
-/* Game Oil Barrel Position */
 .oil-barrel.game-barrel {
     position: absolute;
     bottom: 5%;
@@ -707,7 +658,6 @@ body {
     z-index: 5;
 }
 
-/* Rolling Barrels */
 .barrel {
     position: absolute;
     width: 35px;
@@ -742,7 +692,6 @@ body {
     100% { transform: rotate(360deg); }
 }
 
-/* ===== Overlays ===== */
 .overlay {
     position: fixed;
     top: 0;
@@ -787,7 +736,6 @@ body {
     color: #ffd700;
 }
 
-/* Flash Overlay */
 .flash-overlay {
     background: white;
     z-index: 1000;
@@ -804,7 +752,6 @@ body {
     100% { opacity: 0; }
 }
 
-/* Win Overlay */
 .win-overlay {
     background: rgba(0, 0, 0, 0.95);
 }
@@ -830,3 +777,4 @@ body {
     0%, 100% { transform: scale(1); }
     50% { transform: scale(1.1); }
 }
+/* above part 4 */
